@@ -14,9 +14,9 @@ pyusb mailing list subscription:
 https://sourceforge.net/p/pyusb/mailman/
 
 ==Related project==
-Read the libusb wiki to help you to use pyusb more effectively especially under Windows and macOS.
+libusb, read the libusb wiki to help you to use pyusb more effectively especially under Windows and macOS.
 
-libusb -- https://github.com/libusb/libusb/wiki
+https://github.com/libusb/libusb/wiki
 
 Similar project, for libusb-1.0 API only
 
