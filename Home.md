@@ -27,5 +27,6 @@ https://github.com/trezor/cython-hidapi
 For HID device, you can also use pywinusb if you are interested in Windows only. The name is confusing though since it mentions winusb but winusb is not supported.
 https://github.com/rene-aguirre/pywinusb
 
-How to 
+How to sort out "No BackendError"
+https://github.com/pyusb/pyusb/issues/215
 
